@@ -1,0 +1,5 @@
+{
+  "name": "PowerHub Review Dashboard",
+  "description": "An interactive sentiment analysis dashboard for PowerHub's customer reviews on phone chargers, cables, and power banks. Features batch processing, keyword extraction, and visual distribution charts.",
+  "requestFramePermissions": []
+}
